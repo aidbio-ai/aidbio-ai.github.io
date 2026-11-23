@@ -1,4 +1,4 @@
-/* Only the homepage loads this module. Translation data never replaces HTML markup. */
+/* Shared by pages with complete translation dictionaries. Translation data never replaces HTML markup. */
 (function () {
   'use strict';
   var strings = window.AIDBIO_STRINGS;

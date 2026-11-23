@@ -223,7 +223,6 @@ window.AIDBIO_STRINGS = {
     "apps.cistrome.motifcaption": "ABA-up promoters · enriched motif families are candidates, not binding proof",
     "services.eyebrow": "What we do",
     "services.title": "What AidBio does",
-    "services.strip.label": "Services",
     "cta.float.label": "Quick actions",
     "service.consulting.title": "Scientific Consulting",
     "service.data.title": "AI & Data Science",
@@ -390,7 +389,12 @@ window.AIDBIO_STRINGS = {
     "apps.proposal.wiki.output": "Source passages · traceable claims · reviewed references",
     "apps.proposal.weather.caption": "AidWeather command-line example · source metadata and cache status",
     "apps.proposal.report.caption": "Published example · Jaguariúna maize season, 2022",
-    "apps.proposal.documenttitle": "AidBio — Application layout preview"
+    "apps.proposal.documenttitle": "AidBio — Application layout preview",
+    "nav.pricing": "Services & Pricing",
+    "services.catalogue": "Explore services and pricing",
+    "pricing.invite.title": "Find the right support for your study.",
+    "pricing.invite.text": "Explore scoped packages and hourly support for field trials, bioinformatics and laboratory research.",
+    "pricing.invite.link": "View services and pricing"
   },
   "pt": {
     "nav.skip": "Ir para o conteúdo",
@@ -616,7 +620,6 @@ window.AIDBIO_STRINGS = {
     "apps.cistrome.motifcaption": "Promotores ABA-alta · famílias de motivos são candidatas, não prova de ligação",
     "services.eyebrow": "O que fazemos",
     "services.title": "O que a AidBio faz",
-    "services.strip.label": "Serviços",
     "cta.float.label": "Ações rápidas",
     "service.consulting.title": "Consultoria científica",
     "service.data.title": "IA e ciência de dados",
@@ -783,6 +786,11 @@ window.AIDBIO_STRINGS = {
     "apps.proposal.wiki.output": "Trechos das fontes · afirmações rastreáveis · referências revisadas",
     "apps.proposal.weather.caption": "Exemplo da linha de comando do AidWeather · metadados e estado do cache",
     "apps.proposal.report.caption": "Exemplo publicado · safra de milho em Jaguariúna, 2022",
-    "apps.proposal.documenttitle": "AidBio — Prévia da seção de aplicações"
+    "apps.proposal.documenttitle": "AidBio — Prévia da seção de aplicações",
+    "nav.pricing": "Serviços e preços",
+    "services.catalogue": "Conheça os serviços e preços",
+    "pricing.invite.title": "Encontre o apoio adequado para seu estudo.",
+    "pricing.invite.text": "Conheça os pacotes com escopo definido e o suporte por hora para ensaios de campo, bioinformática e pesquisa de laboratório.",
+    "pricing.invite.link": "Ver serviços e preços"
   }
 };

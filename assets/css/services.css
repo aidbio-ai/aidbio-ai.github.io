@@ -1,0 +1,38 @@
+/* Catalogue uses the shared AidBio surface, type and domain tokens. */
+/* Long catalogue jumps are immediate, including on reduced-motion devices. */
+html { scroll-behavior: auto; }
+.pricing-catalogue { padding-bottom: 64px; }
+.pricing-area-nav, .pricing-area-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-bottom: 24px; }
+.pricing-note { border-left: 3px solid var(--brand-orange); background: var(--surface-card); padding: 20px 24px; color: var(--text-secondary); }
+.pricing-catalogue :is(section, article, th[id]), #catalogue { scroll-margin-top: 104px; }
+.pricing-table th:target { outline: 2px solid var(--brand-orange); outline-offset: 4px; }
+.pricing-area { --pricing-accent: var(--amber-text); border-top: 3px solid var(--pricing-accent); margin-top: 48px; }
+.pricing-area#lab { --pricing-accent: var(--emerald-text); }
+.pricing-table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 1rem; line-height: 1.55; }
+.pricing-table th, .pricing-table td { padding: 20px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border-subtle); overflow-wrap: anywhere; }
+.pricing-table thead th { font-size: .875rem; color: var(--text-secondary); background: var(--surface-elevated); }
+.pricing-table thead th:nth-child(1) { width: 23%; }
+.pricing-table thead th:nth-child(2) { width: 39%; }
+.pricing-table thead th:nth-child(3) { width: 12%; }
+.pricing-table thead th:nth-child(4), .pricing-table thead th:nth-child(5) { width: 13%; }
+.pricing-table tbody th { font-weight: 600; }
+.pricing-table tbody td { color: var(--text-secondary); }
+.pricing-table .price-cell { color: var(--text-primary); font-family: var(--font-mono, monospace); font-size: .875rem; }
+.service-quote { display: block; width: fit-content; font-weight: 500; font-family: var(--font-sans, sans-serif); font-size: .875rem; margin-top: 12px; }
+.pricing-group th { background: var(--surface-elevated); font-size: .875rem; border-top: 1px solid var(--border-subtle); }
+.mobile-cell-label { display: none; }
+.pricing-contact { padding: 32px; }
+.quote-selection { padding: 16px; border: 1px solid var(--border-subtle); border-radius: 8px; overflow-wrap: anywhere; }
+.pricing-scope { max-width: 78ch; }
+@media (max-width: 760px) {
+  .pricing-area-nav .btn { width: 100%; white-space: normal; text-align: left; }
+  .pricing-table, .pricing-table tbody { display: block; }
+  .pricing-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .pricing-table tbody tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border: 1px solid var(--border-subtle); border-radius: 12px; margin-bottom: 16px; background: var(--surface-card); padding: 16px; gap: 16px; }
+  .pricing-table tbody th, .pricing-table tbody td { display: block; width: auto; padding: 0; border: 0; min-width: 0; }
+  .pricing-table tbody th, .pricing-table tbody td:nth-child(2), .pricing-table tbody td:nth-child(3) { grid-column: 1 / -1; }
+  .pricing-table .price-cell { border-top: 1px solid var(--border-subtle); padding-top: 12px; }
+  .mobile-cell-label { display: block; font-family: var(--font-sans, sans-serif); font-size: .875rem; font-weight: 500; color: var(--text-secondary); margin-bottom: 4px; }
+  .pricing-table tbody tr.pricing-group { display: block; background: var(--surface-elevated); border-radius: 4px; }
+  .pricing-contact { padding: 24px 16px; }
+}

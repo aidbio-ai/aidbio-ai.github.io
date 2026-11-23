@@ -19,11 +19,11 @@ The October 2026 redesign follows the supplied `../examples/aidbio_design_system
 
 ## Shared implementation
 
-Edit chrome only in `assets/partials/`, then run `python3 scripts/build-chrome.py`. Header/footer/subnav marker pairs are generated. The script handles root and portfolio pages, correct relative paths, active navigation, and homepage-only language controls. New pages need a unique `main` ID and one h1.
+Edit chrome only in `assets/partials/`, then run `python3 scripts/build-chrome.py`. Header/footer/subnav marker pairs are generated. The script handles root and portfolio pages, correct relative paths, active navigation, and opt-in language controls. New pages need a unique `main` ID and one h1.
 
 All pages load blocking `assets/js/theme.js` after the theme-color meta and before styles. The preference key is `aidbio-theme-preference`, with legacy `aidbio-theme` fallback. Values are `system`, `light`, and `dark`; Auto follows OS changes live. Do not introduce another theme controller. `assets/js/app.js` wires controls, menu, tabs, and copy buttons.
 
-Only the homepage is translated. Its strings are in `assets/i18n/home.js`; `assets/js/i18n.js` updates text, metadata, and accessibility labels. EN/PT controls appear only where translations exist; use natural Brazilian Portuguese. Other pages remain English.
+The homepage and Services & Pricing page are translated. Shared/homepage strings are in `assets/i18n/home.js`; catalogue copy is generated from `assets/data/services.json` into `assets/i18n/services.js`. `assets/js/i18n.js` updates text, metadata, and accessibility labels. EN/PT controls appear only where translations exist; use natural Brazilian Portuguese. Other pages remain English. Regenerate the catalogue with `python3 scripts/build-services.py` and verify it with `--check`.
 
 ## Portfolio and examples
 

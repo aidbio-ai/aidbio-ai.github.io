@@ -868,3 +868,11 @@ body { font-size:1.125rem; line-height:1.65; }
   .service-grid { grid-template-columns: minmax(0, 1fr); }
   .service-card p { grid-column: 2; }
 }
+
+/* Homepage invitation: catalogue amounts live on services.html only. */
+.services-catalogue-action { margin-top: 24px; }
+.pricing-invitation { display: flex; align-items: center; justify-content: space-between; gap: 32px; padding: 32px; border: 1px solid var(--border-subtle); border-left: 3px solid var(--brand-orange); border-radius: 12px; background: var(--surface-card); }
+.pricing-invitation h2 { margin-top: 12px; }
+.pricing-invitation .lead { max-width: 60ch; margin-bottom: 0; }
+.pricing-invitation .btn { flex-shrink: 0; }
+@media (max-width: 760px) { .pricing-invitation { align-items: flex-start; flex-direction: column; padding: 24px; } }

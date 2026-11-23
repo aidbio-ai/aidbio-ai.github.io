@@ -1,0 +1,736 @@
+{
+  "services": [
+    {
+      "id": "field-readiness",
+      "area": "field",
+      "capability": [
+        "consulting"
+      ],
+      "billing": "from",
+      "brl": 1800,
+      "usd": 600,
+      "name": {
+        "en": "Field study readiness review",
+        "pt": "Diagnóstico inicial do estudo de campo"
+      },
+      "description": {
+        "en": "One study. Review the question, treatments, experimental units, available metadata and data readiness. Deliver a feasibility note and prioritized analysis plan.",
+        "pt": "Um estudo. Revisão da pergunta, tratamentos, unidades experimentais, metadados disponíveis e condições dos dados. Entrega de parecer de viabilidade e plano de análise priorizado."
+      }
+    },
+    {
+      "id": "field-design",
+      "area": "field",
+      "capability": [
+        "consulting"
+      ],
+      "billing": "from",
+      "brl": 2800,
+      "usd": 900,
+      "name": {
+        "en": "Field experimental design",
+        "pt": "Delineamento experimental de campo"
+      },
+      "description": {
+        "en": "One site and one crop cycle, one primary outcome. Define units, treatments, blocks and randomization, replication and sampling. Deliver design and data collection templates. Include a sample-size or power assessment when inputs support it.",
+        "pt": "Um local, um ciclo de cultivo e um desfecho principal. Definição de unidades, tratamentos, blocos, casualização, repetições e amostragem. Entrega de delineamento e modelos de coleta. Avaliação de tamanho amostral ou poder estatístico quando os dados permitirem."
+      }
+    },
+    {
+      "id": "field-audit",
+      "area": "field",
+      "capability": [
+        "consulting",
+        "data"
+      ],
+      "billing": "from",
+      "brl": 3500,
+      "usd": 1100,
+      "name": {
+        "en": "Field-trial data audit",
+        "pt": "Auditoria de dados de campo"
+      },
+      "description": {
+        "en": "One site and up to three related tables. Map experimental units, verify keys and units, assess missingness and date alignment. Deliver a data quality memo and analysis plan.",
+        "pt": "Um local e até três tabelas relacionadas. Mapeamento das unidades experimentais, verificação de chaves e unidades, dados ausentes e alinhamento de datas. Entrega de parecer de qualidade e plano de análise."
+      }
+    },
+    {
+      "id": "weather-report",
+      "area": "field",
+      "capability": [
+        "software"
+      ],
+      "billing": "from",
+      "brl": 2500,
+      "usd": 800,
+      "name": {
+        "en": "Weather and crop-season report",
+        "pt": "Relatório climático e da safra"
+      },
+      "description": {
+        "en": "One location and crop season. Deliver an interactive or printable report with public weather history, agreed indicators, figures and source metadata.",
+        "pt": "Uma localização e uma safra. Relatório interativo ou para impressão com histórico climático público, indicadores acordados, figuras e metadados das fontes."
+      }
+    },
+    {
+      "id": "field-analysis",
+      "area": "field",
+      "capability": [
+        "consulting",
+        "data"
+      ],
+      "billing": "from",
+      "brl": 9000,
+      "usd": 3000,
+      "name": {
+        "en": "Field-trial statistical analysis",
+        "pt": "Análise estatística de ensaios de campo"
+      },
+      "description": {
+        "en": "One site, one agreed observation period, up to three outcomes. Estimate treatment or genotype effects with uncertainty and account for blocks or repeated measurements as appropriate. Deliver tables, figures and methods.",
+        "pt": "Um local, um período acordado e até três desfechos. Estimativa de efeitos de tratamentos ou genótipos com incerteza, considerando blocos ou medidas repetidas quando adequado. Entrega de tabelas, figuras e métodos."
+      }
+    },
+    {
+      "id": "field-pilot",
+      "area": "field",
+      "capability": [
+        "data"
+      ],
+      "billing": "from",
+      "brl": 12000,
+      "usd": 4000,
+      "name": {
+        "en": "Field-trial predictive model pilot",
+        "pt": "Piloto de modelagem preditiva para campo"
+      },
+      "description": {
+        "en": "One curated dataset and one target, such as flowering or harvest. Compare a baseline and up to three candidate methods with a validation design suited to time, site and experimental units. Deliver metrics, uncertainty and a feasibility recommendation.",
+        "pt": "Um conjunto de dados organizado e um alvo, como floração ou colheita. Comparação de um modelo de referência e até três métodos candidatos, com validação adequada ao tempo, local e unidades experimentais. Entrega de métricas, incerteza e recomendação de viabilidade."
+      }
+    },
+    {
+      "id": "weather-predictions",
+      "area": "field",
+      "capability": [
+        "data"
+      ],
+      "billing": "from",
+      "brl": 7500,
+      "usd": 2500,
+      "name": {
+        "en": "Does weather improve predictions?",
+        "pt": "O clima melhora as previsões?"
+      },
+      "description": {
+        "en": "Extension for an agreed field-only baseline, one target and one forecast horizon. Compare field-only and field-plus-weather models on identical validation splits. Review weather coverage and feature availability at prediction time.",
+        "pt": "Complemento para um modelo de referência acordado que use apenas dados de campo, um alvo e um horizonte de previsão. Comparação com e sem clima nas mesmas partições de validação. Revisão da cobertura climática e disponibilidade das variáveis no momento da previsão."
+      }
+    },
+    {
+      "id": "sensor-integration",
+      "area": "field",
+      "capability": [
+        "data",
+        "software"
+      ],
+      "billing": "quote",
+      "brl": null,
+      "usd": null,
+      "name": {
+        "en": "Sensor integration or multi-site analysis",
+        "pt": "Integração de sensores ou análise multissítio"
+      },
+      "description": {
+        "en": "Define sensor QC, coverage, synchronization and site comparison rules. Quote for custom merging of stations, loggers, gridded data or multiple field trials.",
+        "pt": "Definição de controle de qualidade dos sensores, cobertura, sincronização e regras de comparação entre locais. Orçamento para integração de estações, registradores, dados em grade ou múltiplos ensaios."
+      }
+    },
+    {
+      "id": "lab-readiness",
+      "area": "lab",
+      "capability": [
+        "consulting"
+      ],
+      "billing": "from",
+      "brl": 1800,
+      "usd": 600,
+      "name": {
+        "en": "Laboratory study readiness review",
+        "pt": "Diagnóstico inicial do estudo de laboratório"
+      },
+      "description": {
+        "en": "One study. Review the question, sample metadata, replication, controls and possible confounding. Deliver a feasibility note and prioritized analysis plan.",
+        "pt": "Um estudo. Revisão da pergunta, metadados das amostras, repetições, controles e possíveis fatores de confusão. Entrega de parecer de viabilidade e plano de análise priorizado."
+      }
+    },
+    {
+      "id": "lab-design",
+      "area": "lab",
+      "capability": [
+        "consulting"
+      ],
+      "billing": "from",
+      "brl": 2800,
+      "usd": 900,
+      "name": {
+        "en": "Laboratory experimental design",
+        "pt": "Delineamento experimental de laboratório"
+      },
+      "description": {
+        "en": "One experiment and one primary outcome. Define controls, biological and technical replicates, randomization and batch or plate allocation. Deliver design and metadata templates. Include sample-size or power assessment when inputs support it.",
+        "pt": "Um experimento e um desfecho principal. Definição de controles, repetições biológicas e técnicas, casualização e distribuição em lotes ou placas. Entrega de delineamento e modelos de metadados. Avaliação de tamanho amostral ou poder estatístico quando os dados permitirem."
+      }
+    },
+    {
+      "id": "lab-audit",
+      "area": "lab",
+      "capability": [
+        "consulting",
+        "data"
+      ],
+      "billing": "from",
+      "brl": 3500,
+      "usd": 1100,
+      "name": {
+        "en": "Laboratory data audit",
+        "pt": "Auditoria de dados de laboratório"
+      },
+      "description": {
+        "en": "One study and up to three input tables, such as assay results, sample metadata and batch records. Verify identifiers, controls, missingness, units and traceability. Deliver a data quality memo and analysis plan.",
+        "pt": "Um estudo e até três tabelas de entrada, como resultados de ensaios, metadados das amostras e registros de lotes. Verificação de identificadores, controles, dados ausentes, unidades e rastreabilidade. Entrega de parecer de qualidade e plano de análise."
+      }
+    },
+    {
+      "id": "lab-analysis",
+      "area": "lab",
+      "capability": [
+        "consulting",
+        "data"
+      ],
+      "billing": "from",
+      "brl": 9000,
+      "usd": 3000,
+      "name": {
+        "en": "Laboratory assay data analysis",
+        "pt": "Análise de dados de ensaios laboratoriais"
+      },
+      "description": {
+        "en": "One experiment, one agreed observation period, up to three outcomes. Analyze supplied assay measurements such as expression, growth or phenotype readouts. Deliver effect estimates, figures, methods and limitations.",
+        "pt": "Um experimento, um período acordado e até três desfechos. Análise de medidas fornecidas, como expressão, crescimento ou fenótipos. Entrega de estimativas de efeito, figuras, métodos e limitações."
+      }
+    },
+    {
+      "id": "rna-counts",
+      "area": "lab",
+      "capability": [
+        "data"
+      ],
+      "billing": "from",
+      "brl": 4800,
+      "usd": 1500,
+      "name": {
+        "en": "Bulk RNA-seq — FASTQ to counts",
+        "pt": "RNA-seq bulk — de FASTQ à matriz de contagens"
+      },
+      "description": {
+        "en": "Up to 12 samples, one organism and a suitable reference. Deliver read QC, alignment or quantification, gene count matrix and processing report.",
+        "pt": "Até 12 amostras, um organismo e uma referência adequada. Entrega de controle de qualidade das leituras, alinhamento ou quantificação, matriz de contagens por gene e relatório de processamento."
+      }
+    },
+    {
+      "id": "rna-interpretation",
+      "area": "lab",
+      "capability": [
+        "data"
+      ],
+      "billing": "from",
+      "brl": 5500,
+      "usd": 1800,
+      "name": {
+        "en": "Bulk RNA-seq — counts to interpretation",
+        "pt": "RNA-seq bulk — das contagens à interpretação"
+      },
+      "description": {
+        "en": "Up to 12 samples and three prespecified comparisons. Deliver sample QC, differential expression, GO or GSEA when supported, figures and a scientific interpretation.",
+        "pt": "Até 12 amostras e três comparações definidas previamente. Entrega de controle de qualidade das amostras, expressão diferencial, GO ou GSEA quando adequado, figuras e interpretação científica."
+      }
+    },
+    {
+      "id": "rna-complete",
+      "area": "lab",
+      "capability": [
+        "data"
+      ],
+      "billing": "from",
+      "brl": 9500,
+      "usd": 3000,
+      "name": {
+        "en": "Bulk RNA-seq — complete computational analysis",
+        "pt": "RNA-seq bulk — análise computacional completa"
+      },
+      "description": {
+        "en": "Combines both stages above within the same limits. Includes an integrated report, reproducible workflow, methods text and handover.",
+        "pt": "Combina as duas etapas anteriores dentro dos mesmos limites. Inclui relatório integrado, fluxo de trabalho reproduzível, texto de métodos e transferência dos materiais."
+      }
+    },
+    {
+      "id": "regulatory-analysis",
+      "area": "lab",
+      "capability": [
+        "data"
+      ],
+      "billing": "from",
+      "brl": 3500,
+      "usd": 1200,
+      "name": {
+        "en": "Regulatory analysis extension",
+        "pt": "Complemento de análise regulatória"
+      },
+      "description": {
+        "en": "One study and up to two gene sets. Assess promoter motif enrichment when the reference and annotations support it. Deliver figures and candidate regulatory hypotheses.",
+        "pt": "Um estudo e até dois conjuntos de genes. Avaliação de enriquecimento de motivos em promotores quando a referência e as anotações permitirem. Entrega de figuras e hipóteses regulatórias candidatas."
+      }
+    },
+    {
+      "id": "public-rna",
+      "area": "lab",
+      "capability": [
+        "data"
+      ],
+      "billing": "from",
+      "brl": 6000,
+      "usd": 2000,
+      "name": {
+        "en": "Public RNA-seq study reanalysis",
+        "pt": "Reanálise de estudo público de RNA-seq"
+      },
+      "description": {
+        "en": "One GEO or SRA study with usable counts, up to 12 samples and three comparisons. Includes metadata assessment and downstream analysis. Raw-read processing can be added to the quote.",
+        "pt": "Um estudo GEO ou SRA com contagens utilizáveis, até 12 amostras e três comparações. Inclui avaliação de metadados e análises posteriores à quantificação. O processamento de leituras brutas pode ser incluído no orçamento."
+      }
+    },
+    {
+      "id": "biomedical-pilot",
+      "area": "lab",
+      "capability": [
+        "data"
+      ],
+      "billing": "from",
+      "brl": 12000,
+      "usd": 4000,
+      "name": {
+        "en": "Biomedical predictive model pilot",
+        "pt": "Piloto de modelagem preditiva biomédica"
+      },
+      "description": {
+        "en": "One curated cohort and one outcome. Compare a baseline and up to three candidate methods. Deliver leakage checks, held-out evaluation, uncertainty and a feasibility recommendation for research use.",
+        "pt": "Uma coorte organizada e um desfecho. Comparação de um modelo de referência e até três métodos candidatos. Entrega de verificações de vazamento de dados, avaliação em dados reservados, incerteza e recomendação de viabilidade para pesquisa."
+      }
+    },
+    {
+      "id": "biomaterials",
+      "area": "lab",
+      "capability": [
+        "data"
+      ],
+      "billing": "from",
+      "brl": 7500,
+      "usd": 2500,
+      "name": {
+        "en": "Biomaterials structure–property analysis",
+        "pt": "Análise estrutura–propriedade de biomateriais"
+      },
+      "description": {
+        "en": "One experimental dataset and up to two mechanical or biological outcomes. Deliver association estimates, uncertainty and assessment of predictive feasibility.",
+        "pt": "Um conjunto de dados experimental e até dois desfechos mecânicos ou biológicos. Entrega de estimativas de associação, incerteza e avaliação da viabilidade preditiva."
+      }
+    },
+    {
+      "id": "networks",
+      "area": "lab",
+      "capability": [
+        "data"
+      ],
+      "billing": "quote",
+      "brl": null,
+      "usd": null,
+      "name": {
+        "en": "Biological networks, protein function or multi-omics",
+        "pt": "Redes biológicas, função de proteínas ou multiômica"
+      },
+      "description": {
+        "en": "Scope co-expression or interaction networks, exploratory protein-function prediction or data integration around a research question, its inputs and validation plan.",
+        "pt": "Definição de redes de coexpressão ou interação, predição exploratória de função de proteínas ou integração de dados em torno de uma pergunta de pesquisa, seus dados de entrada e plano de validação."
+      }
+    },
+    {
+      "id": "manuscript-review",
+      "area": "shared",
+      "capability": [
+        "consulting"
+      ],
+      "billing": "from",
+      "brl": 2400,
+      "usd": 800,
+      "name": {
+        "en": "Manuscript scientific review",
+        "pt": "Revisão científica de manuscrito"
+      },
+      "description": {
+        "en": "One draft up to 6,000 words. Review the argument, methods, interpretation and strength of claims. Deliver prioritized written feedback.",
+        "pt": "Um manuscrito de até 6.000 palavras. Revisão da argumentação, métodos, interpretação e sustentação das afirmações. Entrega de comentários escritos priorizados."
+      }
+    },
+    {
+      "id": "scientific-editing",
+      "area": "shared",
+      "capability": [
+        "consulting"
+      ],
+      "billing": "from",
+      "brl": 3600,
+      "usd": 1200,
+      "name": {
+        "en": "Substantive scientific editing",
+        "pt": "Edição científica substantiva"
+      },
+      "description": {
+        "en": "One existing manuscript up to 6,000 words. Improve structure, terminology and clarity. Include one revision round.",
+        "pt": "Um manuscrito existente de até 6.000 palavras. Melhoria da estrutura, terminologia e clareza. Inclui uma rodada de revisão."
+      }
+    },
+    {
+      "id": "methods-results",
+      "area": "shared",
+      "capability": [
+        "consulting"
+      ],
+      "billing": "from",
+      "brl": 3000,
+      "usd": 1000,
+      "name": {
+        "en": "Methods and results development",
+        "pt": "Redação de métodos e resultados"
+      },
+      "description": {
+        "en": "Up to 2,500 words from finalized analyses and up to six supplied figures or tables.",
+        "pt": "Até 2.500 palavras a partir de análises finalizadas e até seis figuras ou tabelas fornecidas."
+      }
+    },
+    {
+      "id": "reviewer-response",
+      "area": "shared",
+      "capability": [
+        "consulting"
+      ],
+      "billing": "from",
+      "brl": 2400,
+      "usd": 800,
+      "name": {
+        "en": "Response to reviewers",
+        "pt": "Apoio à resposta a pareceristas"
+      },
+      "description": {
+        "en": "One decision letter, up to 15 substantive comments. Deliver draft responses and a manuscript revision plan.",
+        "pt": "Uma carta de decisão e até 15 comentários substantivos. Entrega de minutas de respostas e plano de revisão do manuscrito."
+      }
+    },
+    {
+      "id": "evidence-brief",
+      "area": "shared",
+      "capability": [
+        "consulting"
+      ],
+      "billing": "from",
+      "brl": 3600,
+      "usd": 1200,
+      "name": {
+        "en": "Scientific evidence brief",
+        "pt": "Síntese de evidências científicas"
+      },
+      "description": {
+        "en": "One focused question and up to 20 agreed papers. Deliver an evidence table, linked sources and a short synthesis.",
+        "pt": "Uma pergunta focada e até 20 artigos acordados. Entrega de tabela de evidências, fontes vinculadas e síntese breve."
+      }
+    },
+    {
+      "id": "dashboard",
+      "area": "shared",
+      "capability": [
+        "software"
+      ],
+      "billing": "from",
+      "brl": 8000,
+      "usd": 2800,
+      "name": {
+        "en": "Scientific dashboard prototype",
+        "pt": "Protótipo de painel científico"
+      },
+      "description": {
+        "en": "One prepared data source, up to three views, documented data preparation and handover.",
+        "pt": "Uma fonte de dados preparada e até três visualizações, com preparação dos dados documentada e transferência dos materiais."
+      }
+    },
+    {
+      "id": "custom-workflow",
+      "area": "shared",
+      "capability": [
+        "software"
+      ],
+      "billing": "quote",
+      "brl": null,
+      "usd": null,
+      "name": {
+        "en": "Custom scientific workflow or research tool",
+        "pt": "Pipeline científico ou ferramenta de pesquisa sob medida"
+      },
+      "description": {
+        "en": "Scope the data sources, automation, reproducibility, delivery environment and handover. Includes custom reports or software when commissioned.",
+        "pt": "Definição das fontes de dados, automação, reprodutibilidade, ambiente de entrega e transferência dos materiais. Inclui relatórios ou software sob medida quando contratados."
+      }
+    },
+    {
+      "id": "workshop",
+      "area": "shared",
+      "capability": [
+        "training"
+      ],
+      "billing": "from",
+      "brl": 1400,
+      "usd": 450,
+      "name": {
+        "en": "Team workshop",
+        "pt": "Oficina para equipes"
+      },
+      "description": {
+        "en": "One two-hour remote workshop on an agreed method. Include standard preparation, example materials and Q&A.",
+        "pt": "Uma oficina remota de duas horas sobre método acordado. Inclui preparação padrão, materiais de exemplo e perguntas e respostas."
+      }
+    },
+    {
+      "id": "consultation-hourly",
+      "area": "shared",
+      "capability": [
+        "consulting"
+      ],
+      "billing": "hourly",
+      "brl": 300,
+      "usd": 95,
+      "name": {
+        "en": "Scientific consultation and design assistance",
+        "pt": "Consultoria científica e apoio ao delineamento"
+      },
+      "description": {
+        "en": "Strategy, planning, review, interpretation and research troubleshooting.",
+        "pt": "Estratégia, planejamento, revisão, interpretação e resolução de dificuldades de pesquisa."
+      }
+    },
+    {
+      "id": "analysis-hourly",
+      "area": "shared",
+      "capability": [
+        "data"
+      ],
+      "billing": "hourly",
+      "brl": 350,
+      "usd": 110,
+      "name": {
+        "en": "Bioinformatics, statistics and data analysis",
+        "pt": "Bioinformática, estatística e análise de dados"
+      },
+      "description": {
+        "en": "Quality control, study-specific statistics, data integration and reproducible analysis.",
+        "pt": "Controle de qualidade, estatística específica do estudo, integração de dados e análise reproduzível."
+      }
+    },
+    {
+      "id": "ml-hourly",
+      "area": "shared",
+      "capability": [
+        "data",
+        "software"
+      ],
+      "billing": "hourly",
+      "brl": 450,
+      "usd": 150,
+      "name": {
+        "en": "Scientific ML and AI engineering",
+        "pt": "Machine learning científico e engenharia de IA"
+      },
+      "description": {
+        "en": "Predictive modeling, validation, computer vision, biological networks and scientific workflow engineering.",
+        "pt": "Modelagem preditiva, validação, visão computacional, redes biológicas e engenharia de fluxos de trabalho científicos."
+      }
+    },
+    {
+      "id": "writing-hourly",
+      "area": "shared",
+      "capability": [
+        "consulting"
+      ],
+      "billing": "hourly",
+      "brl": 300,
+      "usd": 95,
+      "name": {
+        "en": "Scientific writing and substantive editing",
+        "pt": "Redação e edição científica substantiva"
+      },
+      "description": {
+        "en": "Methods, results, figures, evidence review and reviewer responses.",
+        "pt": "Métodos, resultados, figuras, revisão de evidências e respostas a pareceristas."
+      }
+    },
+    {
+      "id": "mentoring-hourly",
+      "area": "shared",
+      "capability": [
+        "training"
+      ],
+      "billing": "hourly",
+      "brl": 350,
+      "usd": 110,
+      "name": {
+        "en": "Training and mentoring",
+        "pt": "Treinamento e mentoria"
+      },
+      "description": {
+        "en": "Practical support in Python or R, analysis, reproducibility and applied ML. Custom preparation is scoped separately.",
+        "pt": "Apoio prático em Python ou R, análise, reprodutibilidade e ML aplicado. Preparação personalizada é orçada separadamente."
+      }
+    }
+  ],
+  "areas": {
+    "field": [
+      "field-readiness",
+      "field-design",
+      "field-audit",
+      "weather-report",
+      "field-analysis",
+      "field-pilot",
+      "weather-predictions",
+      "sensor-integration",
+      "manuscript-review",
+      "scientific-editing",
+      "methods-results",
+      "reviewer-response",
+      "evidence-brief",
+      "dashboard",
+      "custom-workflow",
+      "workshop",
+      "consultation-hourly",
+      "analysis-hourly",
+      "ml-hourly",
+      "writing-hourly",
+      "mentoring-hourly"
+    ],
+    "lab": [
+      "lab-readiness",
+      "lab-design",
+      "lab-audit",
+      "lab-analysis",
+      "rna-counts",
+      "rna-interpretation",
+      "rna-complete",
+      "regulatory-analysis",
+      "public-rna",
+      "biomedical-pilot",
+      "biomaterials",
+      "networks",
+      "manuscript-review",
+      "scientific-editing",
+      "methods-results",
+      "reviewer-response",
+      "evidence-brief",
+      "dashboard",
+      "custom-workflow",
+      "workshop",
+      "consultation-hourly",
+      "analysis-hourly",
+      "ml-hourly",
+      "writing-hourly",
+      "mentoring-hourly"
+    ]
+  },
+  "copy": {
+    "en": {
+      "meta.title": "AidBio — Services & Pricing",
+      "meta.description": "Scoped scientific services for field trials, bioinformatics and laboratory research. Explore packages and hourly support.",
+      "pricing.eyebrow": "Services & Pricing",
+      "pricing.title": "Scientific support, scoped to your study.",
+      "pricing.intro": "Choose a package or book hourly support for field trials, bioinformatics and laboratory research. We help with experimental design, data analysis, predictive modeling, scientific reporting and team training.",
+      "pricing.currencies": "BRL applies to Brazilian clients and USD to international clients. These are independently set price lists, not currency conversions.",
+      "pricing.note": "Package prices start at the amounts shown. AidBio confirms the scope, deliverables, timeline and price in writing after reviewing the study and available data. Computing, paid services and other third-party costs are itemized when applicable.",
+      "pricing.field": "Field Trials, Agritech & Weather",
+      "pricing.lab": "Bioinformatics, Experimental Design & Lab Data",
+      "pricing.field.intro": "From study design to field analysis, weather reporting and predictive feasibility.",
+      "pricing.lab.intro": "From sample metadata to reproducible analysis and scientific interpretation.",
+      "pricing.service": "Service",
+      "pricing.deliverable": "What you get",
+      "pricing.billing": "Billing",
+      "pricing.brl": "Brazil (BRL)",
+      "pricing.usd": "International (USD)",
+      "pricing.from": "From",
+      "pricing.quote": "Request a quote",
+      "pricing.hourly": "Per hour",
+      "pricing.request": "Request a quote",
+      "pricing.onrequest": "On request",
+      "pricing.shared": "Shared packages · communication, software & training",
+      "pricing.hours": "Shared hourly support",
+      "pricing.fieldlink": "Field services",
+      "pricing.lablink": "Laboratory services",
+      "pricing.back": "Browse both service areas",
+      "pricing.scope.title": "Scope and research boundaries",
+      "pricing.scope.field": "Design, power assessments and evaluation depend on the study structure and available data. Gridded public weather is distinct from on-site sensor measurements. Predictive findings are reported with their validation level and limitations. The weather comparison extension requires an agreed field-only baseline.",
+      "pricing.scope.lab": "Standard RNA-seq packages assume short-read bulk data, usable metadata, adequate replication and one appropriate reference. Single-cell, de novo, complex longitudinal, unusually deep and multi-study projects are quoted separately. These are advisory and computational services: sample collection, extraction, library preparation, sequencing and wet-lab execution are supplied by the client or a contracted laboratory under a separate arrangement.",
+      "pricing.scope.shared": "Standard analysis packages include documented methods, data and code handover where applicable, and one consolidated in-scope revision. New datasets, comparisons or outcomes change the scope. Cloud computing, hosting, paid inputs and third-party costs are confirmed in the quote.",
+      "pricing.contact.title": "Tell us about your study.",
+      "pricing.contact.intro": "Choose a service above to prepare an email, or start with your research question. The draft remains yours to edit and send.",
+      "pricing.contact.fields": "Include your research objective, study design or available inputs, expected deliverable and timeline. For field projects, add sites, seasons, outcomes and weather or sensor data. For laboratory projects, add the organism, sample count and input format.",
+      "pricing.contact.email": "Prepare quote email",
+      "pricing.contact.fallback": "No email app? Write to contact@aidbio.org using the guidance above.",
+      "pricing.contact.original": "Discuss a project on the homepage",
+      "pricing.examples": "Explore existing scientific examples"
+    },
+    "pt": {
+      "meta.title": "AidBio — Serviços e preços",
+      "meta.description": "Serviços científicos com escopo definido para ensaios de campo, bioinformática e pesquisa de laboratório. Conheça os pacotes e o suporte por hora.",
+      "pricing.eyebrow": "Serviços e preços",
+      "pricing.title": "Apoio científico com escopo definido para seu estudo.",
+      "pricing.intro": "Escolha um pacote ou contrate suporte por hora para ensaios de campo, bioinformática e pesquisa de laboratório. Apoiamos sua equipe no delineamento experimental, na análise de dados, na modelagem preditiva, na elaboração de relatórios científicos e na capacitação.",
+      "pricing.currencies": "Os valores em BRL se aplicam a clientes no Brasil e os valores em USD a clientes internacionais. São listas de preços independentes, sem conversão cambial.",
+      "pricing.note": "Os preços dos pacotes partem dos valores indicados. Após avaliar o estudo e os dados disponíveis, a AidBio confirma por escrito o escopo, as entregas, o prazo e o preço. Computação, serviços pagos e outros custos de terceiros são discriminados quando aplicáveis.",
+      "pricing.field": "Ensaios de campo, agritech e clima",
+      "pricing.lab": "Bioinformática, delineamento experimental e dados de laboratório",
+      "pricing.field.intro": "Do delineamento à análise de campo, aos relatórios climáticos e à avaliação de viabilidade preditiva.",
+      "pricing.lab.intro": "Dos metadados das amostras à análise reproduzível e à interpretação científica.",
+      "pricing.service": "Serviço",
+      "pricing.deliverable": "O que você recebe",
+      "pricing.billing": "Cobrança",
+      "pricing.brl": "Brasil (BRL)",
+      "pricing.usd": "Internacional (USD)",
+      "pricing.from": "A partir de",
+      "pricing.quote": "Sob orçamento",
+      "pricing.hourly": "Por hora",
+      "pricing.request": "Solicitar orçamento",
+      "pricing.onrequest": "Sob consulta",
+      "pricing.shared": "Pacotes compartilhados · comunicação, software e capacitação",
+      "pricing.hours": "Suporte por hora · compartilhado",
+      "pricing.fieldlink": "Serviços de campo",
+      "pricing.lablink": "Serviços de laboratório",
+      "pricing.back": "Ver as duas áreas de serviços",
+      "pricing.scope.title": "Escopo e limites da pesquisa",
+      "pricing.scope.field": "Delineamento, avaliação de poder estatístico e avaliação de modelos dependem da estrutura do estudo e dos dados disponíveis. Dados climáticos públicos em grade diferem de medições de sensores no local. Resultados preditivos são apresentados com seu nível de validação e limitações. O complemento de comparação com clima requer um modelo de referência acordado, baseado apenas em dados de campo.",
+      "pricing.scope.lab": "Os pacotes padrão de RNA-seq pressupõem dados bulk de leituras curtas, metadados utilizáveis, replicação adequada e uma referência apropriada. Projetos de célula única, de novo, longitudinais complexos, de profundidade excepcional ou com múltiplos estudos são orçados separadamente. Os serviços são consultivos e computacionais: coleta, extração, preparo de bibliotecas, sequenciamento e execução experimental são fornecidos pelo cliente ou por laboratório contratado em acordo separado.",
+      "pricing.scope.shared": "Os pacotes padrão de análise incluem métodos documentados, transferência de dados e código quando aplicável e uma revisão consolidada dentro do escopo. Novos conjuntos de dados, comparações ou desfechos alteram o escopo. Computação em nuvem, hospedagem, insumos pagos e custos de terceiros são confirmados no orçamento.",
+      "pricing.contact.title": "Conte sobre seu estudo.",
+      "pricing.contact.intro": "Escolha um serviço acima para preparar um e-mail ou comece pela sua pergunta de pesquisa. Você pode editar o rascunho antes de enviá-lo.",
+      "pricing.contact.fields": "Inclua o objetivo da pesquisa, o delineamento ou os dados disponíveis, a entrega esperada e o prazo. Para projetos de campo, informe locais, safras, desfechos e dados climáticos ou de sensores. Para laboratório, informe o organismo, o número de amostras e o formato dos dados.",
+      "pricing.contact.email": "Preparar e-mail de orçamento",
+      "pricing.contact.fallback": "Sem aplicativo de e-mail? Escreva para contact@aidbio.org seguindo as orientações acima.",
+      "pricing.contact.original": "Conversar sobre um projeto na página inicial",
+      "pricing.examples": "Conheça os exemplos científicos existentes"
+    }
+  }
+}
