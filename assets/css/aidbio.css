@@ -502,7 +502,7 @@ select { font:inherit; color:var(--text-primary); background:var(--surface-card)
   --border-subtle: #dae2ef;
   --text-primary: #202c43;
   --text-secondary: #52627a;
-  --text-muted: #687991;
+  --text-muted: #5b6b83;
   --nav-bg: rgba(255, 255, 255, .94);
   --shadow-card: 0 12px 32px -22px rgba(25, 48, 103, .35);
 }
