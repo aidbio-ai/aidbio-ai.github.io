@@ -328,3 +328,10 @@ Follow-up to the 18 November entry, on `main` after PR #11 merged.
 - Desktop: hidden while the inline hero buttons are on screen, shown after them, hidden again at contact.
 - Hidden bar links cannot receive focus (children use `visibility: hidden`).
 - Not covered: synthetic touch-swipe gestures do not scroll in headless Chromium even on a blank test page, so momentum scrolling and the iOS Safari address bar resize were not exercised. A quick thumb-scroll on a real phone is still worthwhile. No code change was needed.
+### Launch review — 9 December 2026
+
+- Live check in a browser: `https://aidbio.org/` redirects to `https://www.aidbio.org/` (matches `CNAME`), but canonicals, `og:url`, sitemap and robots pointed at the apex. Moved all of them to `https://www.aidbio.org/`. No DNS or CNAME change.
+- Added a 1200×630 social preview card (`assets/img/og-card.png`, rendered from the existing header mark/wordmark and homepage headline) plus `og:image`, `og:type`, `og:site_name` and `twitter:card` on public pages; added missing `og:url`/`og:title` on AidWeather and Arabidopsis; added `services.html` to the sitemap; marked 404 `noindex`.
+- axe-core (WCAG 2 A/AA + best practice) on 13 pages at 320px in light and dark: light-theme muted text (`#687991`, 4.0–4.4:1) failed AA on every page; darkened to `#5b6b83` (≥4.8:1 on all surfaces). Remaining: portfolio orange "Bio" wordmark (logo, exempt), one dark copy button on tools.html, two minor role warnings, one portfolio heading-order note. No page overflowed at 320px; no local console errors (Plotly CDN unreachable from the sandbox only).
+- Spelling check (codespell) on English pages found no typos. Removed committed merge-conflict markers from CLAUDE.md, keeping the current upstream text.
+- Passed chrome check, 25-page site check, services/catalogue checks, example checks, six theme tests, JS syntax checks and `git diff --check`.

@@ -1,6 +1,6 @@
 # AidBio website
 
-Public site for AidBio at [aidbio.org](https://aidbio.org). Static HTML on GitHub Pages, with self-hosted fonts and shared CSS/JavaScript. No framework or package install is required.
+Public site for AidBio at [aidbio.org](https://www.aidbio.org). Static HTML on GitHub Pages, with self-hosted fonts and shared CSS/JavaScript. No framework or package install is required.
 
 ## Preview
 
