@@ -296,13 +296,6 @@ Mobile-first homepage order and floating actions — 18 November 2026:
 - Browser pane (375px, 320px, 1280px dark): section order verified by measured offsets (title → figures → strip → services → workflow → applications → contact); no horizontal overflow at 375px or 320px (EN and PT); floating bar fixed and visible while scrolling, 68px at 320px in Portuguese; strip 2×2 on phones and 4-up on desktop; dark theme rendered. The preview pane did not deliver real scroll-driven frames (IntersectionObserver and requestAnimationFrame never fired), so show/hide was verified by dispatching `scroll` after programmatic scrolling: visible mid-page, hidden at hero buttons (desktop), contact and footer. Keyboard focus order and real-device scrolling were not checked.
 - No commit, push, deployment or DNS change.
 
-Floating action bar real-scroll check — 9 December 2026 (follow-up to the 18 November entry, on `main` after PR #11 merged):
-- Headless Chromium (Playwright) with phone emulation: iPhone SE 320×568, Pixel 5 393×727 and a 320×640 touch viewport, each in EN and PT, plus 1280×800 desktop. Scrolled with real wheel input (genuine `scroll` events, not dispatched), top to bottom and back.
-- Phones: bar visible at load and mid-page; hidden once the contact section reaches the bar (about 200–310px from the viewport top) and through the footer; shows again on scrolling back up. Tapping "Discuss a project" scrolls to `#contact` and the bar hides; tapping "Explore our work" with touch goes to `#work` and the bar stays. Buttons 44px tall (47px in PT, "Converse sobre seu projeto" / "Conheça os projetos"). No horizontal overflow, no console errors.
-- Desktop: hidden while the inline hero buttons are on screen, shown after them, hidden again at contact.
-- Hidden bar links cannot receive focus (children use `visibility: hidden`).
-- Not covered: synthetic touch-swipe gestures do not scroll in headless Chromium even on a blank test page, so momentum scrolling and the iOS Safari address bar resize were not exercised. A quick thumb-scroll on a real phone is still worthwhile. No code change was needed.
-
 ## Services & Pricing local review — 23 November 2026
 
 - Added a separate bilingual `services.html` catalogue in the existing site style. The homepage contains an invitation and four capability links, with no BRL/USD amounts. Shared header/mobile/footer navigation was regenerated; portfolio changes are generated chrome only.
@@ -326,3 +319,12 @@ Floating action bar real-scroll check — 9 December 2026 (follow-up to the 18 N
 - Owner approved the final simplified layout and requested commit, push, CI completion and confirmation of live publication. Reviewed all pending implementation, generated navigation, source data, EN/PT dictionaries, checks, documentation and four retained review images. No new file exceeds 100 KB. Existing non-homepage HTML changes are navigation-only; archived scientific example content is unchanged.
 - Re-ran catalogue generation and content checks, chrome/application synchronization, 25-page site checks, independent archived-example checksum/data checks, six theme tests, JavaScript syntax checks and Git whitespace check: all passed. Browser evidence is the completed local review above.
 - Fetched origin and verified Pages publishes main at the repository root (legacy Pages build). The existing working branch is already contained in origin/main; release work is based on the current published history. Preserved the remote-only CLAUDE.md unchanged.
+
+## Floating action bar real-scroll check — 9 December 2026
+
+Follow-up to the 18 November entry, on `main` after PR #11 merged.
+- Headless Chromium (Playwright) with phone emulation: iPhone SE 320×568, Pixel 5 393×727 and a 320×640 touch viewport, each in EN and PT, plus 1280×800 desktop. Scrolled with real wheel input (genuine `scroll` events, not dispatched), top to bottom and back.
+- Phones: bar visible at load and mid-page; hidden once the contact section reaches the bar (about 200–310px from the viewport top) and through the footer; shows again on scrolling back up. Tapping "Discuss a project" scrolls to `#contact` and the bar hides; tapping "Explore our work" with touch goes to `#work` and the bar stays. Buttons 44px tall (47px in PT, "Converse sobre seu projeto" / "Conheça os projetos"). No horizontal overflow, no console errors.
+- Desktop: hidden while the inline hero buttons are on screen, shown after them, hidden again at contact.
+- Hidden bar links cannot receive focus (children use `visibility: hidden`).
+- Not covered: synthetic touch-swipe gestures do not scroll in headless Chromium even on a blank test page, so momentum scrolling and the iOS Safari address bar resize were not exercised. A quick thumb-scroll on a real phone is still worthwhile. No code change was needed.
