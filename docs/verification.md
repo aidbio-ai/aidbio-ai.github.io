@@ -320,6 +320,14 @@ Mobile-first homepage order and floating actions — 18 November 2026:
 - Re-ran catalogue generation and content checks, chrome/application synchronization, 25-page site checks, independent archived-example checksum/data checks, six theme tests, JavaScript syntax checks and Git whitespace check: all passed. Browser evidence is the completed local review above.
 - Fetched origin and verified Pages publishes main at the repository root (legacy Pages build). The existing working branch is already contained in origin/main; release work is based on the current published history. Preserved the remote-only CLAUDE.md unchanged.
 
+## Floating action bar real-scroll check — 9 December 2026
+
+Follow-up to the 18 November entry, on `main` after PR #11 merged.
+- Headless Chromium (Playwright) with phone emulation: iPhone SE 320×568, Pixel 5 393×727 and a 320×640 touch viewport, each in EN and PT, plus 1280×800 desktop. Scrolled with real wheel input (genuine `scroll` events, not dispatched), top to bottom and back.
+- Phones: bar visible at load and mid-page; hidden once the contact section reaches the bar (about 200–310px from the viewport top) and through the footer; shows again on scrolling back up. Tapping "Discuss a project" scrolls to `#contact` and the bar hides; tapping "Explore our work" with touch goes to `#work` and the bar stays. Buttons 44px tall (47px in PT, "Converse sobre seu projeto" / "Conheça os projetos"). No horizontal overflow, no console errors.
+- Desktop: hidden while the inline hero buttons are on screen, shown after them, hidden again at contact.
+- Hidden bar links cannot receive focus (children use `visibility: hidden`).
+- Not covered: synthetic touch-swipe gestures do not scroll in headless Chromium even on a blank test page, so momentum scrolling and the iOS Safari address bar resize were not exercised. A quick thumb-scroll on a real phone is still worthwhile. No code change was needed.
 ### Launch review — 9 December 2026
 
 - Live check in a browser: `https://aidbio.org/` redirects to `https://www.aidbio.org/` (matches `CNAME`), but canonicals, `og:url`, sitemap and robots pointed at the apex. Moved all of them to `https://www.aidbio.org/`. No DNS or CNAME change.
