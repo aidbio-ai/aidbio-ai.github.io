@@ -93,10 +93,10 @@ page = f'''<!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{COPY['en']['meta.title']}</title><meta name="description" content="{COPY['en']['meta.description']}">
-<link rel="canonical" href="https://aidbio.org/services.html"><meta property="og:title" content="{COPY['en']['meta.title']}"><meta property="og:description" content="{COPY['en']['meta.description']}"><meta property="og:url" content="https://aidbio.org/services.html">
+<link rel="canonical" href="https://www.aidbio.org/services.html"><meta property="og:title" content="{COPY['en']['meta.title']}"><meta property="og:description" content="{COPY['en']['meta.description']}"><meta property="og:url" content="https://www.aidbio.org/services.html"><meta property="og:type" content="website"><meta property="og:site_name" content="AidBio"><meta property="og:image" content="https://www.aidbio.org/assets/img/og-card.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="AidBio logo with the line: Complex data? We translate!"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F8FAFC"><script src="assets/js/theme.js"></script>
 <link rel="icon" href="assets/img/favicon.png"><link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/css/aidbio.css?v=20261123-services-v2"><link rel="stylesheet" href="assets/css/services.css?v=20261123-services-v2">
+<link rel="stylesheet" href="assets/css/aidbio.css?v=20261209-launch"><link rel="stylesheet" href="assets/css/services.css?v=20261123-services-v2">
 </head><body class="site-refresh">
 <!--chrome:header active="services" i18n="1"--><!--/chrome:header-->
 {main}
